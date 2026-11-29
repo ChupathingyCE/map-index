@@ -1,9 +1,9 @@
 {
  "blacklist": [],
- "expires": 1796097570,
+ "expires": 1796207963,
  "halt": false,
  "halt_reason": "",
- "issued": 1795838370,
+ "issued": 1795948763,
  "map_index": 1,
  "maps": [
   {
@@ -674,5 +674,5 @@
   }
  ],
  "refresh": 3600,
- "serial": 16
+ "serial": 17
 }
